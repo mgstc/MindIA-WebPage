@@ -1,0 +1,2 @@
+# MindIA-WebPage
+proyecto Mindia 
